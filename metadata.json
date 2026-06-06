@@ -1,0 +1,6 @@
+{
+  "name": "Team Availability Tracker",
+  "description": "Interactive visual dashboard for tracking, managing, and synchronizing team status and availability in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
